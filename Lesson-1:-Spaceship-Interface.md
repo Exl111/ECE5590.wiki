@@ -8,15 +8,15 @@ https://drive.google.com/file/d/12l4E763MsU950rIGdggafVnYZ8gj_yM-/view?usp=shari
 **CODE**
 
 
-'int switchState = 0;
-Void setup() {
+    'int switchState = 0;
+    Void setup() {
 	pinMode(3, OUTPUT);
 	pinMode(4, OUTPUT);
 	pinMode(5, OUTPUT);
 	pinMode(2, INPUT);
-}
+    }
 
-Void loop(){
+    Void loop(){
 	switchState = digitalRead(2);
 	if(switchState == LOW){
 	// the button is not pressed
@@ -37,7 +37,7 @@ Void loop(){
 	delay(250);
 	}
 
-}'
+    }'
 
 **LESSONS LEARNED**
 * Set Input and Output pins
