@@ -2,6 +2,7 @@
 
 
 **Setup Picture**
+
 https://drive.google.com/file/d/12l4E763MsU950rIGdggafVnYZ8gj_yM-/view?usp=sharing
 
 **CODE**
@@ -40,6 +41,6 @@ void loop() {
 
 
 **LESSONS LEARNED**
-> Set Input and Output pins
-> Delays
-> Switchstate
+* Set Input and Output pins
+* Delays
+* Switchstate
