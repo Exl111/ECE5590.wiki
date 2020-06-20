@@ -25,9 +25,5 @@ while True:
     read_ser=ser.readline()
     command=read_ser.decode('ASCII')
     print(command)
-    blink(11)
-       
-    
-
-        
+    blink(11)       
 `
