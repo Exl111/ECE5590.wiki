@@ -87,6 +87,7 @@ delay(200);
 
 * How to interface Arduino with the Raspberry Pi
 * Serial read and Serial Write
+*Install OS on Raspberry Pi
 
 
  
