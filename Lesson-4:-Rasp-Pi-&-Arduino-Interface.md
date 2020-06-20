@@ -1,7 +1,7 @@
 **Python Code**
 
   
-``import serial
+`import serial
 import RPi.GPIO as GPIO
 import time
 
@@ -21,8 +21,8 @@ while True: //Reads serial input from arduino
     read_ser=ser.readline()
     command=read_ser.decode('ASCII')
     print(command)
-    blink(11)``
-       
+    blink(11)
+`      
     
 
         
