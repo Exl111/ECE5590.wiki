@@ -1,28 +1,28 @@
 **Python Code**
 
-`import serial
+  
+``import serial
 import RPi.GPIO as GPIO
 import time
 
 ser=serial.Serial("/dev/ttyACM0",9600)  #change ACM number as found from ls /dev/tty/ACM*
 ser.baudrate=9600
 
-
-
-def blink(pin):
+def blink(pin):   //Blink function
     GPIO.output(pin,GPIO.HIGH)  
     time.sleep(1)  
     GPIO.output(pin,GPIO.LOW)  
     time.sleep(1)  
     return
 
-
-
-
 GPIO.setmode(GPIO.BOARD)
 GPIO.setup(11,GPIO.OUT)
-while True:
+while True: //Reads serial input from arduino
     read_ser=ser.readline()
     command=read_ser.decode('ASCII')
     print(command)
-    blink(11)`      
+    blink(11)``
+       
+    
+
+        
