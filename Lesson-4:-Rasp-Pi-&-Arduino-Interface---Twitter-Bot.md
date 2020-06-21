@@ -83,7 +83,7 @@ delay(200);
 ***
 
 
-# **Learnings**
+# **Lessons Learned**
 
 * How to interface Arduino with the Raspberry Pi
 * Serial read and Serial Write
