@@ -2,6 +2,7 @@ ECE5590
 
 
 AssignmentsIn-class programming (ICP)
+
 1.ICP is an individual contribution. However, you will work in a team for the ICP
 
 2.Solve the given programming assignment
