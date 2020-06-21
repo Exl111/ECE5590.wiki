@@ -1,10 +1,10 @@
-**Description**
+# **Description**
 
-
+# **Set-Up Picture**
 
 ***
 
-**Code**
+# **Code**
 #include "ThingSpeak.h"
 #include <LiquidCrystal.h>
 #include <SoftwareSerial.h>
@@ -50,3 +50,5 @@ delay(1000);                        // wait 1000ms for next reading
 
 
 ***
+
+# **Lessons Learned**
