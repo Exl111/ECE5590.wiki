@@ -11,6 +11,7 @@ https://drive.google.com/file/d/16ZDrncHMwlaqOXP93ayIXxh8-lLTTLYE/view?usp=shari
 # **Code**
 
 ## Arduino
+```
 int trigPin = 12;    // Trigger
 int echoPin = 11;    // Echo
 const int buzzer = 9;
@@ -74,9 +75,9 @@ void loop() {
   delay(250);
 }
 
-
+```
 ## Python
-
+```
 import serial
 
 serial_port = '/dev/ttyACM0';
@@ -93,7 +94,7 @@ print(line)
 output_file.write(line);
 
 output_file.close();
-
+```
 
 
 # **Lessons Learned**
