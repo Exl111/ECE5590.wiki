@@ -6,7 +6,7 @@ The data collected (distance in cm and inches) will be then outputted in a text 
 
 # **Set-Up Picture**
 
-https://drive.google.com/file/d/16ZDrncHMwlaqOXP93ayIXxh8-lLTTLYE/view?usp=sharing
+(https://drive.google.com/file/d/16ZDrncHMwlaqOXP93ayIXxh8-lLTTLYE/view?usp=sharing
 
 # **Code**
 
