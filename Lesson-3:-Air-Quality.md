@@ -13,6 +13,8 @@ https://www.youtube.com/watch?v=dIfeyKl0b7U
 ***
 
 # **Code**
+```
+
 #include "ThingSpeak.h"
 #include <LiquidCrystal.h>
 #include <SoftwareSerial.h>
@@ -56,6 +58,7 @@ ThingSpeak.setField(1,sensorValue);
 delay(1000);                        // wait 1000ms for next reading
 }
 
+```
 
 ***
 
