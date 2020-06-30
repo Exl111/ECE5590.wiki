@@ -6,6 +6,7 @@ In this project we will be creating a weather station that uploads data to the i
 https://drive.google.com/file/d/159zMsMkB6LJNXpjSOXXbApH0TLXnSzWn/view?usp=sharing
 
 # **Code**
+```
 
 #include "DHT.h"
 #define DHTPIN 7
@@ -141,6 +142,8 @@ delay(200); }
 
 
   }
+
+```
 
 # **Lessons Learned**
 * Importance of Arduino Library
