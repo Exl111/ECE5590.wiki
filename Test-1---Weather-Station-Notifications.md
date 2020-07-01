@@ -22,6 +22,10 @@ Adafruit_VEML6070 uv = Adafruit_VEML6070();
 #define VEML6070_ADDR_L     (0x38) ///< Low address
 
 
+
+int Rpin3 = 10; //MQ
+int Gpin3 = 9; //MQ
+
 int Rpin = 8; //Temp
 int Gpin = 7; //Temp
 
@@ -31,10 +35,12 @@ int Gpin2 = 5; //Humidity
 int Rpin2 = 4; //Humidity
 
 int pin;
-long duration, cm, inches;
 float hum; //Humidity
 float temp; //Temperature 
 
+int smokeA0 = A0;
+// Your threshold value
+int sensorThres = 400;
 
 
 
@@ -46,6 +52,7 @@ void setup() {
   uv.begin(VEML6070_1_T); 
 
   //Define inputs and outputs
+    pinMode(smokeA0, INPUT);
 
   
 }
@@ -62,11 +69,10 @@ digitalWrite(Gpin, LOW);
 ///////////////////UV SENSOR//////////////////////
 //////////////////////////////////////////////////
 
-  Serial.print("UV Index: ");
-  Serial.print("\n");
+  Serial.print("UV Index: "); 
   Serial.print(uv.readUV()/230); //250
+  Serial.print(" - "); 
 
-  Serial.print("\n");
 
   if(uv.readUV()/230>=0 && uv.readUV()/230<689 )
   {
@@ -95,7 +101,8 @@ digitalWrite(Gpin, LOW);
   }
   
  Serial.print("\n");
-  delay(5000);
+ 
+  delay(1000);
   
   
   
@@ -209,6 +216,51 @@ delay(200);
   digitalWrite(Gpin, HIGH);
   delay(500);
 }
+ Serial.print("\n");
+
+//////////////////////////////////////////////////
+///////////////////MQ SENSOR//////////////////////
+//////////////////////////////////////////////////
+
+ int analogSensor = analogRead(smokeA0);
+{
+  Serial.print("Air Test Value: ");
+  Serial.println(analogSensor);
+  // Checks if it has reached the threshold value
+  
+  if (analogSensor > sensorThres)
+  {
+    Serial.print("DANGER");
+    digitalWrite(Rpin3, HIGH);
+    delay(500);
+    digitalWrite(Rpin3, LOW);
+    delay(500);
+    digitalWrite(Rpin3, HIGH);
+    delay(500);
+    digitalWrite(Rpin3, LOW);
+    delay(500);
+    digitalWrite(Rpin3, HIGH);
+    delay(500);
+    digitalWrite(Gpin3, LOW);
+ }
+  
+  else
+  {
+    Serial.print("SAFE");
+    digitalWrite(Rpin3, LOW);
+    digitalWrite(Gpin3, HIGH);
+    digitalWrite(Gpin3, LOW);
+    delay(500);
+    digitalWrite(Gpin3, HIGH);
+    delay(500);
+    digitalWrite(Gpin3, LOW);
+    delay(500);
+    digitalWrite(Gpin3, HIGH);
+    delay(500);
+  }
+  delay(100);
+}
+
 
 
 
@@ -226,7 +278,6 @@ Serial.print("\n");
 
   
 }
-
 ```
 
 # **Lessons Learned**
