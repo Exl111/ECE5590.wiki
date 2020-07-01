@@ -843,3 +843,6 @@ void loop()
 ```
 
 # Lessons Learned
+* Node-Red Installation
+* Arduino and Node-Red Interface
+* Node-Red Dashboard controls
