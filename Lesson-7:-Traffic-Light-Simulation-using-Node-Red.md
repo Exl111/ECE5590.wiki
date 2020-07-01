@@ -4,6 +4,7 @@ We were tasked with controlling a stop light (made of LEDs) using the Node Red d
 
 # Set-Up Picture
 
+https://drive.google.com/file/d/18PpCYuFpp2S9xwCgXNv24cjREMqyK7--/view?usp=sharing
 
 # Code
 
