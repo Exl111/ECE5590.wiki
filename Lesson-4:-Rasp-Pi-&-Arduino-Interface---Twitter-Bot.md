@@ -14,7 +14,7 @@ https://drive.google.com/file/d/14q74M8zf0-0NGfOAaSPkN7MWWYp8LVlS/view?usp=shari
 ***
 
 ## **Python Code**
-
+```
 `{  
 import serial
 import RPi.GPIO as GPIO
@@ -39,10 +39,10 @@ while True: //Reads serial input from arduino
     blink(11)
 
 ***
-
+```
 ## **Arduino Code**
 
-
+```
 #include <DHT.h>
 
 
@@ -78,7 +78,7 @@ Serial.print("Temperature: ");
 Serial.println(temp);
 delay(200);
 }
-
+```
 
 ***
 
