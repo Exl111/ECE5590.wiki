@@ -1,17 +1,17 @@
-**Lesson Description:** Basic IoT project to control spaceship / Fire alarm by the blinks of LED’s
+# **Lesson Description:** Basic IoT project to control spaceship / Fire alarm by the blinks of LED’s
 
-**Team Members**
+# **Team Members**
 
 ### Anshit Saxena
 ### Jarar Bangash
 ### Sushant Acharya
 ### Emmanuel Lagamon
 
-**Setup Picture**
+# **Setup Picture**
 
 https://drive.google.com/file/d/12l4E763MsU950rIGdggafVnYZ8gj_yM-/view?usp=sharing
 
-**CODE**
+# **CODE**
 
 
     'int switchState = 0;
@@ -45,7 +45,7 @@ https://drive.google.com/file/d/12l4E763MsU950rIGdggafVnYZ8gj_yM-/view?usp=shari
 
     }'
 
-**LESSONS LEARNED**
+# **LESSONS LEARNED**
 * Set Input and Output pins
 * Delays
 * Switchstate
