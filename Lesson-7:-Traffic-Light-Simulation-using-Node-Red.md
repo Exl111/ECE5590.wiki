@@ -1,12 +1,11 @@
 # Description
 We were tasked with controlling a stop light (made of LEDs) using the Node Red dashboard.
 
-# Set-Up Picture
-
-## Anshit Saxena
-## Jarar Bangash
-## Sushant Acharya
-## Emmanuel Lagamon
+# Team Members
+Anshit Saxena
+Jarar Bangash
+Sushant Acharya
+Emmanuel Lagamon
 
 
 # Set-Up Picture
