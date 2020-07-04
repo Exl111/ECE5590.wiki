@@ -6,7 +6,10 @@ Anshit Saxena
 Jarar Bangash
 Sushant Acharya
 Emmanuel Lagamon
-Circuit Set Up
+
+
+## Circuit Set Up
+
 
 
 ## Readings of the temperature sensor
