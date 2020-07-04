@@ -1,10 +1,11 @@
 **Lesson Description:** Basic IoT project to control spaceship / Fire alarm by the blinks of LED’s
 
 **Team Members**
-Anshit Saxena
-Jarar Bangash
-Sushant Acharya
-Emmanuel Lagamon
+
+## Anshit Saxena
+## Jarar Bangash
+## Sushant Acharya
+## Emmanuel Lagamon
 
 **Setup Picture**
 
