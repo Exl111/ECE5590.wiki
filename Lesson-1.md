@@ -2,10 +2,10 @@
 
 **Team Members**
 
-## Anshit Saxena
-## Jarar Bangash
-## Sushant Acharya
-## Emmanuel Lagamon
+### Anshit Saxena
+### Jarar Bangash
+### Sushant Acharya
+### Emmanuel Lagamon
 
 **Setup Picture**
 
