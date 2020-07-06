@@ -23,3 +23,4 @@ The RBE (Report by exception) node passes data only when it has been changed. Th
 ![](https://github.com/ayrahca007/cs-490-IoT/blob/master/ICP%208/Screenshot/Range%20Node.PNG)
 
 # Video Link
+https://youtu.be/ncNlK7IOX30
